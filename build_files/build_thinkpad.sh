@@ -5,7 +5,7 @@ set -oue pipefail
 echo "::group:: Configure thinkpad tooling"
 dnf -y copr enable sneexy/python-validity
 dnf -y remove tuned tuned-ppd
-dnf -y install https://github.com/erpalma/throttled/releases/download/v0.13/throttled-0.13-1.noarch.rpm
+dnf -y install https://github.com/erpalma/throttled/releases/download/v0.14/throttled-0.14-1.noarch.rpm
 dnf -y install --allowerasing igt-gpu-tools fprintd-clients fprintd-clients-pam open-fprintd python3-validity tlp tlp-rdw zcfan
 
 dnf -y copr disable sneexy/python-validity
