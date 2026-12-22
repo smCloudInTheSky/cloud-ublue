@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /build_files/
 COPY system_files /files
 
-FROM ghcr.io/ublue-os/bluefin:stable@sha256:e62fdf4cc121bb0fd307febaae90a1f4ceb56f5f6ff93e92cff5e829e11c335e as cloud-ublue
+FROM ghcr.io/ublue-os/bluefin:stable@sha256:76865ba9445f1fc5e9c6758a3a2ce679c1a5a9e9863bf97ef6db006367dfc2c7 as cloud-ublue
 
 # Static system configuration (gamemode.ini, polkit rules, flatpak lists).
 # Keep defaults in /etc: on install/upgrade bootc turns the image's /etc into
