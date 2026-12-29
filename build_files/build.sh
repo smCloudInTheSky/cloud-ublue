@@ -113,6 +113,8 @@ FEDORA_PACKAGES=(
     vmaf-models
     wtype
     ydotool
+    ddrescue
+    testdisk
 )
 
 ${DNF} --setopt=install_weak_deps=False install "${FEDORA_PACKAGES[@]}"
